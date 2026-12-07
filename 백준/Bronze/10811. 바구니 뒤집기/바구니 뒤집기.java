@@ -1,32 +1,36 @@
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
+import java.util.StringTokenizer;
 
 public class Main {
     public static StringBuilder sb = new StringBuilder();
     public static void main(String[] args) throws Exception {
         BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
-        String[] split = in.readLine().split(" ");
-        int N = Integer.parseInt(split[0]);
-        int M = Integer.parseInt(split[1]);
-
-        int[] box = new int[N + 1];
-
-        for (int i = 1; i <= N; i++) {
-            box[i] = i;
+        StringTokenizer st = new StringTokenizer(in.readLine());
+        int N = Integer.parseInt(st.nextToken());
+        int M = Integer.parseInt(st.nextToken());
+        int[] basket = new int[N + 1];
+        
+        for (int i = 0; i < N + 1; i++) {
+        	basket[i] = i;
         }
-
-        for (int i = 1; i <= M; i++) {
-            String[] split1 = in.readLine().split(" ");
-            for (int j = 0; j < (Integer.parseInt(split1[0]) + Integer.parseInt(split1[1]) )/ 2 - Integer.parseInt(split1[0])+1; j++) {
-                int temp = box[Integer.parseInt(split1[0]) + j];
-                box[Integer.parseInt(split1[0]) + j] = box[Integer.parseInt(split1[1])-j];
-                box[Integer.parseInt(split1[1])-j] = temp;
-            }
-
+        for (int i = 0; i < M; i++) {
+        	st = new StringTokenizer(in.readLine());
+        	int a = Integer.parseInt(st.nextToken());
+        	int b = Integer.parseInt(st.nextToken());
+        	
+        	while (a <= b) {
+        		int temp = basket[a];
+        		basket[a] = basket[b];
+        		basket[b] = temp;
+        		a++;
+        		b--;
+        	}
         }
-
-        for (int i = 1; i <= N; i++) {
-            System.out.print(box[i] + " ");
+        for (int i = 1; i < N + 1; i++) {
+        	sb.append(basket[i]).append(" ");
         }
+        System.out.println(sb);
     }
 }
