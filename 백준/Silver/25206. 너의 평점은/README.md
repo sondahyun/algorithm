@@ -1,18 +1,18 @@
 # [Silver V] 너의 평점은 - 25206 
 
-[문제 링크](https://www.acmicpc.net/problem/25206) 
+[문제 링크](https://acmicpc.net/problem/25206) 
 
 ### 성능 요약
 
-메모리: 14308 KB, 시간: 104 ms
+메모리: 17672 KB, 시간: 159 ms, 언어: Java 11
 
 ### 분류
 
-수학, 구현, 문자열
+사칙연산, 구현, 수학, 문자열
 
 ### 제출 일자
 
-2026년 1월 19일 23:51:43
+2026년 12월 11일 15:28:37
 
 ### 문제 설명
 
@@ -20,49 +20,49 @@
 
 <p>치훈이의 전공평점을 계산해주는 프로그램을 작성해보자.</p>
 
-<p>전공평점은 전공과목별 (학점 × 과목평점)의 합을 학점의 총합으로 나눈 값이다.</p>
+<p>전공평점은&nbsp;전공과목별 (학점&nbsp;× 과목평점)의 합을 학점의 총합으로 나눈 값이다.</p>
 
-<p>인하대학교 컴퓨터공학과의 등급에 따른 과목평점은 다음 표와 같다.</p>
+<p>인하대학교 컴퓨터공학과의 등급에 따른 과목평점은 다음 표와&nbsp;같다.</p>
 
 <table border="1" cellpadding="1" cellspacing="1" class="table table-bordered" style="width: 150px;">
-	<tbody>
-		<tr>
-			<td style="text-align: center;">A+</td>
-			<td style="text-align: center;">4.5</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">A0</td>
-			<td style="text-align: center;">4.0</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">B+</td>
-			<td style="text-align: center;">3.5</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">B0</td>
-			<td style="text-align: center;">3.0</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">C+</td>
-			<td style="text-align: center;">2.5</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">C0</td>
-			<td style="text-align: center;">2.0</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">D+</td>
-			<td style="text-align: center;">1.5</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">D0</td>
-			<td style="text-align: center;">1.0</td>
-		</tr>
-		<tr>
-			<td style="text-align: center;">F</td>
-			<td style="text-align: center;">0.0</td>
-		</tr>
-	</tbody>
+<tbody>
+<tr>
+<td style="text-align: center;">A+</td>
+<td style="text-align: center;">4.5</td>
+</tr>
+<tr>
+<td style="text-align: center;">A0</td>
+<td style="text-align: center;">4.0</td>
+</tr>
+<tr>
+<td style="text-align: center;">B+</td>
+<td style="text-align: center;">3.5</td>
+</tr>
+<tr>
+<td style="text-align: center;">B0</td>
+<td style="text-align: center;">3.0</td>
+</tr>
+<tr>
+<td style="text-align: center;">C+</td>
+<td style="text-align: center;">2.5</td>
+</tr>
+<tr>
+<td style="text-align: center;">C0</td>
+<td style="text-align: center;">2.0</td>
+</tr>
+<tr>
+<td style="text-align: center;">D+</td>
+<td style="text-align: center;">1.5</td>
+</tr>
+<tr>
+<td style="text-align: center;">D0</td>
+<td style="text-align: center;">1.0</td>
+</tr>
+<tr>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">0.0</td>
+</tr>
+</tbody>
 </table>
 
 <p>P/F 과목의 경우 등급이 <code>P</code>또는 <code>F</code>로 표시되는데, 등급이 <code>P</code>인 과목은 계산에서 제외해야 한다.</p>
