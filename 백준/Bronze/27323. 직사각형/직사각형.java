@@ -1,15 +1,18 @@
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
+import java.io.*;
+import java.util.*;
 
 public class Main {
-    public static int[][] A;
-    public static int[][] B;
-    public static int[][] C;
+    public static StringBuilder sb = new StringBuilder();
     public static void main(String[] args) throws Exception {
         BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
-        int A = Integer.parseInt(in.readLine());
-        int B = Integer.parseInt(in.readLine());
+        StringTokenizer st = new StringTokenizer(in.readLine());
         
-        System.out.println(A*B);
+        int A = Integer.parseInt(st.nextToken());
+        
+        st = new StringTokenizer(in.readLine());
+        int B = Integer.parseInt(st.nextToken());
+        
+        sb.append(A*B);
+        System.out.println(sb);
     }
 }
